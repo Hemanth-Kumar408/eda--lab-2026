@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 
 print("Python :", sys.version.split()[0])
 print("numpy 12:", np.__version__)
-print("pandas 123:", pd.__version__)
+print("pandas :", pd.__version__)
 print("matplotlib:", matplotlib.__version__)
 
 # a one-line smoke test of the plotting back-end
