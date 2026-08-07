@@ -4,7 +4,7 @@ import pandas as pd
 import matplotlib
 import matplotlib.pyplot as plt
 
-print("Python 1:", sys.version.split()[0])
+print("Python :", sys.version.split()[0])
 print("numpy 12:", np.__version__)
 print("pandas 123:", pd.__version__)
 print("matplotlib:", matplotlib.__version__)
