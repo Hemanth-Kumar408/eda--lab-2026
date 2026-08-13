@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 import matplotlib
 import matplotlib.pyplot as plt
-
+print("24/04/2007")
 print("Python :", sys.version.split()[0])
 print("numpy 12:", np.__version__)
 print("pandas :", pd.__version__)
